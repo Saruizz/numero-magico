@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juego del Número Mágico</title>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="contenedor-juego">
+      <!-- Título del juego -->
+      <h1>🎯 Número Mágico</h1>
+      <p class="subtitulo">¡Adivina el número entre 1 y 100!</p>
+
+      <!-- Información del juego -->
+      <div class="informacion-juego">
+        <div class="tarjeta-info">
+          <div class="etiqueta-info">Intento actual</div>
+          <div class="valor-info" id="intentoActual">1</div>
+        </div>
+        <div class="tarjeta-info">
+          <div class="etiqueta-info">Intentos restantes</div>
+          <div class="valor-info" id="intentosRestantes">10</div>
+        </div>
+      </div>
+
+      <!-- Input para la conjetura -->
+      <div class="contenedor-entrada">
+        <input
+          type="number"
+          id="entradaConjetura"
+          placeholder="Ingresa tu número..."
+          min="1"
+          max="100"
+          autocomplete="off"
+        />
+        <button id="botonEnviar">🚀 Adivinar</button>
+      </div>
+
+      <!-- Mensaje de feedback -->
+      <div
+        id="mensajeRetroalimentacion"
+        class="retroalimentacion predeterminado"
+      >
+        ¡Bienvenido! Ingresa un número entre 1 y 100
+      </div>
+
+      <!-- Historial de intentos -->
+      <div class="seccion-intentos">
+        <div class="titulo-intentos">📋 Tus intentos anteriores:</div>
+        <div id="listaIntentos" class="lista-intentos">
+          <span class="intentos-vacios">Aún no has hecho ningún intento</span>
+        </div>
+      </div>
+
+      <!-- Botón para reiniciar -->
+      <button id="botonReiniciar">🎮 Jugar de nuevo</button>
+    </div>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
